@@ -2,6 +2,15 @@
   "count": 471,
   "channels": [
     {
+      "id": "my-music-channel",
+      "name": "My Music Channel",
+      "logo": "",
+      "group": "Music",
+      "source": "Music",
+      "url": "https://example.com/your-music-stream.m3u8"
+    },
+
+    {
       "id": "10Bold.au@Sydney",
       "name": "10 Bold (1080p)",
       "logo": "https://i.imgur.com/2xglh33.png",
